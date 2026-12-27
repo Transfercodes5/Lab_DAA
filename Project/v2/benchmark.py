@@ -54,11 +54,5 @@ def main():
         results = run_benchmark(path)
         print_results(maze_name, maze.shape, results)
         
-    print("\nKey Observations:")
-    print("1. Path Quality: BFS and Dijkstra always give the shortest path. DFS gives a much longer, suboptimal path.")
-    print("2. Explored States: In unweighted maze, BFS and Dijkstra explore the exact same number of states.")
-    print("3. Time Taken: BFS is faster than Dijkstra because queue operations are O(1) while heap operations in Dijkstra are O(log V).")
-    print("4. Memory: BFS and Dijkstra memory is proportional to the width of the frontier. DFS memory depends on search depth.")
-
 if __name__ == "__main__":
     main()
